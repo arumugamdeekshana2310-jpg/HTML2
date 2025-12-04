@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title> Audio,image and Video </title>
+</head>
+<body>
+   <h2> Audio </h2>
+   <audio controls>
+        <source src="C:\Users\HP\Downloads\file_example_MP3_1MG.mp3">
+   </audio>
+<h2> video </h2>
+<video controls width = "400" height = "300">
+   <source src = "C:\Users\HP\Downloads\file_example_MP4_480_1_5MG.mp4" type = "video/mp4">
+   </video>
+<h2>Image</h2>
+<img src="C:\Users\HP\Downloads\pexels-pixabay-56866.jpg" alt="flower" width="500" height="333">
+<a href= "https://images.pexels.com/photos/56866/garden-rose-red-pink-56866.jpeg">
+</body>
+</html>
+
